@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f5f0e6;
+  color: rgba(47, 79, 58, 0.9);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: rgba(224, 160, 36, 0.8);
+  color: #2f4f3a;
+}
+
+a {
+  transition: color 150ms ease;
+}
